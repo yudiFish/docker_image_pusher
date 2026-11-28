@@ -1,1 +1,1 @@
-pgvector/pgvector:pg17
+mwader/static-ffmpeg:7.1.1
